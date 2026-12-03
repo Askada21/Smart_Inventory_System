@@ -985,19 +985,6 @@ Potential extensions include:
 - Interactive dashboard development.
 - Data-driven decision support.
 
-## Author
-
-**Daria Osypova**
-
-BSc (Hons) Data Science and Artificial Intelligence  
-Technological University Dublin, Ireland
-
-Interests: Data Analytics, Data Science,
-Software Engineering, and Business Intelligence.
-
-- [GitHub](https://github.com/Askada21)
-- [Portfolio](https://askada21.github.io/MyPortfolio/)
-
 ## Acknowledgements
 
 - Kaggle for providing the retail inventory dataset.
