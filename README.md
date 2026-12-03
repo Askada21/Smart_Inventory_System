@@ -115,7 +115,7 @@ The Sales Analytics dashboard provides an overview
 of retail sales performance, estimated revenue,
 units sold, and historical sales trends.
 
-![Sales Analytics Dashboard](screenshots/sales_dashboard.png)
+![Sales Analytics dashboard showing estimated revenue, units sold, store count, and monthly revenue trends](screenshots/sales_dashboard.png)
 
 ### Inventory Performance
 
@@ -123,7 +123,7 @@ The Inventory Performance dashboard compares historical
 stock coverage across stores and identifies locations
 that may require additional inventory monitoring.
 
-![Inventory Performance Dashboard](screenshots/inventory_dashboard.png)
+![Inventory Performance dashboard showing average stock coverage and coverage comparisons across five stores](screenshots/inventory_dashboard.png)
 
 ### Replenishment Planning
 
@@ -132,7 +132,7 @@ products and calculates recommended order quantities
 using forecast demand and configurable replenishment
 parameters.
 
-![Replenishment Dashboard](screenshots/replenishment_dashboard.png)
+![Replenishment Planning dashboard showing store and date selection, lead time, safety stock, high-risk products, and recommended order quantities](screenshots/replenishment_dashboard.png)
 
 ## Technology Stack
 
@@ -655,7 +655,8 @@ Smart-Inventory-System/
 ├── screenshots/
 │   ├── sales_dashboard.png
 │   ├── inventory_dashboard.png
-│   └── replenishment_dashboard.png
+│   ├── replenishment_dashboard.png
+│   └── automated_tests.png
 │
 ├── services/
 │   └── inventory_service.py
@@ -851,6 +852,13 @@ python -m pytest tests/ -v -m integration
 
 Integration tests require a running PostgreSQL
 instance and a populated project database.
+
+### Example Test Results
+
+The screenshot below shows a recorded pytest run
+with all 27 collected tests passing.
+
+![Pytest terminal output showing all 27 collected tests passing](screenshots/automated_tests.png)
 
 ### Testing Coverage
 
